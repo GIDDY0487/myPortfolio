@@ -45,11 +45,16 @@ body{
     height: 5rem;
 }
 
-.navigation ul{
+.nav ul{
     list-style-type: none;
-    display: flex;
 }
 
+.nav ul li a{
+    list-style-type: none;
+    text-decoration: none;
+    color: #C4E2F5;
+}
+/* 
 .navigation ul li{
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1rem;
@@ -62,13 +67,32 @@ body{
     outline-style: solid;
     border-radius: 1rem;
     padding: .2rem .4rem;
-}
-
-.navigation ul li:hover{
-    background-color: white;
+} */
+/* 
+.nav ul li a:hover{
+    background-color: #C4E2F5;
+    padding: 0.2rem 1rem;
+    border-radius: 1rem;
     color: black;
     cursor: pointer;
     outline-style: none;
+} */
+
+.services{
+    position: relative;
+}
+
+.servicesbtn{
+    background-color: transparent;
+    border: none;
+}
+
+.services-dropdown{
+    position: absolute;
+}
+
+.services-dropdown a{
+    color: #2C5EAD;
 }
 
 .home{
@@ -84,9 +108,9 @@ body{
 
 img{
     width: 15rem;
-    border-radius: 1rem;
+    /* border-radius: 1rem; */
 }
-
+/* 
 .secondContainer{
     display: grid;
     margin: 0rem;
@@ -123,7 +147,7 @@ img{
 
 .links i:hover{
     cursor: pointer;
-}
+} */
 
 /* .area-01{
     flex-grow: 1;
@@ -163,6 +187,14 @@ img{
     font-weight: bold;
 }
 
+.description-space button{
+    border: none;
+    color: #2C5EAD;
+    text-transform: capitalize;
+    background-color: transparent;
+    font-weight: bold;
+}
+
 .hire-me{
     margin: 0rem 0rem 0rem 2rem;
     padding: 2rem;
@@ -179,4 +211,8 @@ img{
     border-radius: 1rem;
     border: none;
     background-color: transparent;
+}
+
+.hire-me button:hover{
+    cursor: pointer;
 }
